@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+.venv/
+
+# Large data (download separately)
+data/cvelistV5/
+
+# Trained models (publish to HuggingFace)
+models/
+*.pt
+*.bin
+*.safetensors
+
+# Secrets
+.env
+.env.*
+*.token
+
+# OS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+
+# Poetry
+poetry.lock

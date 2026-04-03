@@ -1,0 +1,22 @@
+[tool.poetry]
+name = "cyberscale-training"
+version = "1.0.0"
+description = "Training pipeline for CyberScale cyber incident severity models"
+authors = ["Eric Romang"]
+license = "Apache-2.0"
+readme = "README.md"
+repository = "https://github.com/eromang/CyberScale-Training"
+
+[tool.poetry.dependencies]
+python = ">=3.11,<4.0"
+torch = ">=2.2.0,<3.0.0"
+transformers = ">=4.40.0,<5.0.0"
+scikit-learn = ">=1.4.0,<2.0.0"
+pandas = ">=2.2.0,<3.0.0"
+matplotlib = ">=3.8.0,<4.0.0"
+datasets = ">=2.18.0,<3.0.0"
+requests = ">=2.31.0,<3.0.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
